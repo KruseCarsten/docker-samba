@@ -19,8 +19,9 @@ fi
 
 # Create custom user if SAMBA_USER differs from default smbuser
 if [ "$SAMBA_USER" != "smbuser" ] && ! id "$SAMBA_USER" >/dev/null 2>&1; then
-    adduser -S -D -H -h /tmp -s /sbin/nologin -G smb -u "$SAMBA_UID" -o "$SAMBA_USER"
+    useradd -M -d /tmp -s /sbin/nologin -g smb -u "$SAMBA_UID" -o "$SAMBA_USER"
 fi
+
 
 # Generate default smb.conf if none is mounted/present
 if [ ! -f "$CONFIG_FILE" ]; then
