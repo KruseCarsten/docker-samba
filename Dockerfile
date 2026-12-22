@@ -42,4 +42,4 @@ HEALTHCHECK --interval=60s --timeout=15s \
 
 # Add startup script and define entrypoint
 COPY --chmod=0755 ./scripts/samba.sh /usr/bin/samba.sh
-ENTRYPOINT ["/sbin/tini", "-p", "-g", "--", "/usr/bin/samba.sh"]
+ENTRYPOINT ["/sbin/tini", "-g", "--", "/usr/bin/samba.sh"]
