@@ -1,8 +1,13 @@
-# docker-samba
+# Docker - Samba
 
-[![Build & Test](https://github.com)](https://github.com)
-[![License: MIT](https://shields.io)](https://opensource.org)
-[![Docker Pulls](https://shields.io)](https://hub.docker.com/r/bksolutions/samba)
+[![Docker Image Size](https://badgen.net/docker/size/bksolutions/holdingnuts?icon=docker&label=image%20size)](https://hub.docker.com/r/bksolutions/samba/)
+[![Docker Pulls](https://badgen.net/docker/pulls/bksolutions/holdingnuts?icon=docker&label=pulls)](https://hub.docker.com/r/bksolutions/samba/)
+[![Docker Stars](https://badgen.net/docker/stars/bksolutions/holdingnuts?icon=docker&label=stars)](https://hub.docker.com/r/bksolutions/samba/)
+
+![Github stars](https://badgen.net/github/stars/KruseCarsten/docker-samba?icon=github&label=stars)
+![Github forks](https://badgen.net/github/forks/KruseCarsten/docker-samba?icon=github&label=forks)
+![Github issues](https://img.shields.io/github/issues/KruseCarsten/docker-samba)
+![Github last-commit](https://img.shields.io/github/last-commit/KruseCarsten/docker-samba)
 
 Lightweight, multi-architecture Docker container for providing SMB/CIFS network shares using Samba.
 
