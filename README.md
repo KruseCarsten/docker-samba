@@ -2,6 +2,8 @@
 
 [![Build & Test](https://github.com)](https://github.com)
 [![License: MIT](https://shields.io)](https://opensource.org)
+[![Docker Pulls](https://shields.io)](https://hub.docker.com/r/bksolutions/samba)
+
 
 Lightweight, multi-architecture Docker container for providing SMB/CIFS network shares using Samba.
 
