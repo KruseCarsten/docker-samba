@@ -36,6 +36,19 @@ jobs:
         run: |
           docker run -d --name samba-test -e SAMBA_PASS=testpass local-test/${{ env.IMAGE_NAME }}:ci
           sleep 5
+          if ! docker ps --filter "name=samba-test" --filter "status=running" | grep -q samba-test; then
+            echo "Container exited unexpectedly. Logs:"
+            docker logs samba-test
+            docker rm -f samba-test || true
+            exit 1
+          fi
+          docker exec samba-test testparm -s
+          docker rm -f samba-test
+
+      - name: Test container startup & Samba config
+        run: |
+          docker run -d --name samba-test -e SAMBA_PASS=testpass local-test/${{ env.IMAGE_NAME }}:ci
+          sleep 5
           docker exec samba-test testparm -s
           docker ps --filter "name=samba-test" --filter "status=running" | grep samba-test
           docker rm -f samba-test
